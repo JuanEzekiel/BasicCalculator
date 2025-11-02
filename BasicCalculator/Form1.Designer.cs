@@ -1,6 +1,6 @@
 ﻿namespace BasicCalculator
 {
-    partial class Form1
+    partial class frmBasicCalculator
     {
         /// <summary>
         /// Required designer variable.
@@ -49,21 +49,25 @@
             // 
             // txtb_num1
             // 
-            this.txtb_num1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F);
+            this.txtb_num1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
             this.txtb_num1.Location = new System.Drawing.Point(36, 98);
             this.txtb_num1.Multiline = true;
             this.txtb_num1.Name = "txtb_num1";
             this.txtb_num1.Size = new System.Drawing.Size(343, 50);
             this.txtb_num1.TabIndex = 1;
+            this.txtb_num1.Text = "0";
+            this.txtb_num1.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             // 
             // txtb_num2
             // 
-            this.txtb_num2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F);
+            this.txtb_num2.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
             this.txtb_num2.Location = new System.Drawing.Point(39, 235);
             this.txtb_num2.Multiline = true;
             this.txtb_num2.Name = "txtb_num2";
             this.txtb_num2.Size = new System.Drawing.Size(343, 50);
             this.txtb_num2.TabIndex = 2;
+            this.txtb_num2.Text = "0";
+            this.txtb_num2.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             // 
             // cbOperator
             // 
@@ -78,7 +82,7 @@
             // 
             this.rtb_Total.BackColor = System.Drawing.Color.Black;
             this.rtb_Total.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F);
-            this.rtb_Total.ForeColor = System.Drawing.Color.Green;
+            this.rtb_Total.ForeColor = System.Drawing.Color.LimeGreen;
             this.rtb_Total.Location = new System.Drawing.Point(39, 314);
             this.rtb_Total.Name = "rtb_Total";
             this.rtb_Total.Size = new System.Drawing.Size(343, 116);
@@ -95,8 +99,9 @@
             this.btn_Compute.TabIndex = 5;
             this.btn_Compute.Text = "Compute";
             this.btn_Compute.UseVisualStyleBackColor = true;
+            this.btn_Compute.Click += new System.EventHandler(this.btn_Compute_Click);
             // 
-            // Form1
+            // frmBasicCalculator
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -108,8 +113,9 @@
             this.Controls.Add(this.txtb_num2);
             this.Controls.Add(this.txtb_num1);
             this.Controls.Add(this.label1);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Name = "frmBasicCalculator";
+            this.Text = "frmBasicCalculator";
+            this.Load += new System.EventHandler(this.frmBasicCalculator_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

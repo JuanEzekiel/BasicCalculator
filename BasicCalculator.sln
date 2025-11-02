@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36603.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicCalculator", "BasicCalculator\BasicCalculator.csproj", "{2CD5A93C-9D32-4283-A67F-C811F0EB2C43}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorPrivateAssembly", "CalculatorPrivateAssembly\CalculatorPrivateAssembly.csproj", "{D458AD14-8D90-420C-A03C-7702A67BF6F2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{2CD5A93C-9D32-4283-A67F-C811F0EB2C43}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2CD5A93C-9D32-4283-A67F-C811F0EB2C43}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2CD5A93C-9D32-4283-A67F-C811F0EB2C43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D458AD14-8D90-420C-A03C-7702A67BF6F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D458AD14-8D90-420C-A03C-7702A67BF6F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D458AD14-8D90-420C-A03C-7702A67BF6F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D458AD14-8D90-420C-A03C-7702A67BF6F2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
